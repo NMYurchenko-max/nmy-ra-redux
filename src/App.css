@@ -1,0 +1,208 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+  width: 60%;
+}
+
+.tasks-container {
+  min-width: 100%;
+}
+
+.form-search {
+  height: 60px;
+  margin-bottom: 20px;
+}
+
+.search-input {
+  height: 100%;
+  width: 100%;
+  font-size: 1.3rem;
+  padding: 15px;
+  box-sizing: border-box;
+  border-radius: 10px;
+  border: 1px solid #646cff;
+  background-color: #1a1a1a;
+  color: rgba(255, 255, 255, 0.87);
+  transition: all 0.25s ease;
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: #535bf2;
+  box-shadow: 0 0 0 3px rgba(100, 108, 255, 0.2);
+}
+
+.search-input:hover {
+  border-color: #747bff;
+}
+
+.task-input {
+  max-width: 60%;
+  padding: 15px;
+  box-sizing: border-box;
+  font-size: 1.3rem;
+  border-radius: 10px;
+  border: 1px solid #646cff;
+  background-color: #1a1a1a;
+  color: rgba(255, 255, 255, 0.87);
+  transition: all 0.25s ease;
+}
+
+
+.tast-price-input {
+  max-width: 23%;
+  width: 100%;
+  padding: 15px;
+  box-sizing: border-box;
+  font-size: 1.3rem;
+  margin-left: 10px;
+  border-radius: 10px;
+  border: 1px solid #646cff;
+  background-color: #1a1a1a;
+  color: rgba(255, 255, 255, 0.87);
+  transition: all 0.25s ease;
+}
+
+.tast-price-input:focus,
+.task-input:focus {
+  outline: none;
+  border-color: #535bf2;
+  box-shadow: 0 0 0 3px rgba(100, 108, 255, 0.2);
+}
+
+.tast-price-input:hover,
+.task-input:hover {
+  border-color: #747bff;
+}
+
+.save-task,
+.task-edit-cancel {
+  padding: 15px;
+  box-sizing: border-box;
+  font-size: 1.3rem;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  font-weight: 500;
+  font-family: inherit;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.save-task {
+  margin: 0 10px;
+  background-color: #646cff;
+  color: white;
+}
+
+.save-task:hover {
+  background-color: #535bf2;
+  border-color: #747bff;
+}
+
+.task-edit-cancel {
+  background-color: #1a1a1a;
+  color: rgba(255, 255, 255, 0.87);
+  border-color: #646cff;
+}
+
+.task-edit-cancel:hover {
+  background-color: #646cff;
+  color: white;
+}
+
+.task {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  padding: 10px;
+  margin: 5px 0;
+  border-radius: 8px;
+  background-color: rgba(100, 108, 255, 0.1);
+  border: 1px solid rgba(100, 108, 255, 0.2);
+}
+
+.task-text {
+  font-size: 1.2rem;
+  margin-right: 20px;
+  color: rgba(255, 255, 255, 0.87);
+}
+
+.task-price {
+  font-size: 1.2rem;
+  margin-right: 20px;
+  color: #646cff;
+  font-weight: 500;
+}
+
+.tasks-list {
+  padding: 0;
+  padding-left: 20px;
+  width: 100%;
+}
+
+.edit,
+.delete-task {
+  font-size: 1.2rem;
+  margin-right: 10px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.edit {
+  background-color: #646cff;
+  color: white;
+}
+
+.edit:hover {
+  background-color: #535bf2;
+  border-color: #747bff;
+}
+
+.delete-task {
+  background-color: #1a1a1a;
+  color: rgba(255, 255, 255, 0.87);
+  border-color: #646cff;
+}
+
+.delete-task:hover {
+  background-color: #dc3545;
+  border-color: #dc3545;
+  color: white;
+}
+
+/* Поддержка светлой темы */
+@media (prefers-color-scheme: light) {
+  .search-input,
+  .task-input,
+  .tast-price-input {
+    background-color: #f9f9f9;
+    color: #213547;
+    border-color: #646cff;
+  }
+
+  .search-input:hover,
+  .task-input:hover,
+  .tast-price-input:hover {
+    border-color: #747bff;
+  }
+
+  .task-edit-cancel,
+  .delete-task {
+    background-color: #f9f9f9;
+    color: #213547;
+  }
+
+  .task {
+    background-color: rgba(100, 108, 255, 0.05);
+    border-color: rgba(100, 108, 255, 0.1);
+  }
+
+  .task-text {
+    color: #213547;
+  }
+}
